@@ -10,6 +10,10 @@ public class Duplicates {
         String word = "Leetree";
         System.out.println("Duplicates in given string " + word + " : ");
         Set<Character> uniqueLetters = new LinkedHashSet<>();
+        word.chars()
+                        .mapToObj(c->(char) c)
+                                .filter(c->!uniqueLetters.add(c)).forEach(c->System.out.println(c));
+
                 word.chars()
                     .mapToObj(c -> (char) c)
                     .filter(c -> !uniqueLetters.add(c)).forEach(System.out::println);
